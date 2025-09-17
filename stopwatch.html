@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="stopwatch.css">
+    
+</head>
+<body>
+    <div class="container" >
+       
+
+       <h1 class="minecraft-lettering">STOPWATCH</h1>
+
+       <p id="time" class="minecraft-lettering">
+        <span id="hrs">00</span>:<span id="tens">00</span>:<span id="secs">00</span>:<span id="ms">00</span>
+       </p>
+   
+       <div  id="buttons" >
+
+         <button id="start" onclick="start()">start</button>  
+         <button id="stop" onclick="stop()">stop</button> 
+         <button id="reset" onclick="reset()">reset</button>
+     </div>
+    </div>
+   
+    <script src="stopwatch.js"></script>
+</body>
+</html>
